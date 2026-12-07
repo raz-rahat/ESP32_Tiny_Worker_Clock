@@ -156,31 +156,6 @@ Active buzzer এর **+** পিন **GPIO 25** এ আর **−** পিন **
 
 ---
 
-## 🧑‍💻 নিজে কোড থেকে bin বানাতে চাইলে
-
-1. **Arduino IDE** তে **esp32 by Espressif** বোর্ড প্যাকেজ ইনস্টল করুন।
-2. Library Manager থেকে এই লাইব্রেরিগুলো ইনস্টল করুন:
-   - **Adafruit SSD1306 (by Adafruit)**
-   - **Adafruit GFX Library (by Adafruit)**
-3. `TinyWorkerClock_OLED/TinyWorkerClock_OLED.ino` ফাইলটা খুলুন।
-4. Tools মেনু:
-   - Board: **ESP32 Dev Module**
-   - Upload Speed: **921600**
-   - Flash Size: **4MB (32Mb)**
-   - Partition Scheme: **Default 4MB with spiffs**
-5. **Sketch → Export Compiled Binary** চাপুন।
-6. `build/esp32.esp32.esp32/` ফোল্ডারে `TinyWorkerClock_OLED.ino.merged.bin` পাবেন। এটাই 0x0 ঠিকানায় ফ্ল্যাশ করার ফাইল।
-
-## 📁 ফোল্ডার
-
-```
-├── README.md
-└── TinyWorkerClock_OLED/
-    └── TinyWorkerClock_OLED.ino
-```
-
----
-
 ## 🙏 ক্রেডিট
 
 **MD RAZ** — প্রজেক্ট, কোড ও ভিডিও
